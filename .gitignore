@@ -83,3 +83,7 @@ jspm_packages/
 
 # DynamoDB Local files
 .dynamodb/
+
+# Local documentation files (keep private)
+PROJECT_SUMMARY.md
+DEVELOPMENT_LOG.md
