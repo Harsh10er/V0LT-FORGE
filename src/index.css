@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --voltforge-primary: #3b82f6;
+  --voltforge-secondary: #1e40af;
+  --voltforge-accent: #f59e0b;
+  --voltforge-dark: #0f172a;
+  --voltforge-light: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  background-color: var(--voltforge-light);
+  color: var(--voltforge-dark);
+  line-height: 1.6;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Custom VoltForge styles */
+.voltforge-gradient {
+  background: linear-gradient(135deg, var(--voltforge-primary), var(--voltforge-secondary));
+}
